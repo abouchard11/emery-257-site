@@ -1,0 +1,249 @@
+/* ==========================================================================
+   Emery 257 — page art direction on top of Armature (example only)
+   ========================================================================== */
+
+:root {
+  --accent: #9c6c2c;          /* darker gold for AA text on bone */
+  --accent-deco: var(--gold); /* decorative gold (rules, bars, fills) */
+}
+.surface-dark {
+  --accent: var(--gold);
+  --accent-deco: var(--gold);
+}
+
+/* --- Skip link ------------------------------------------------------------ */
+.skip {
+  position: fixed;
+  top: 0.75rem; left: 0.75rem;
+  z-index: 200;
+  padding: 0.7rem 1rem;
+  background: var(--ink-900);
+  color: var(--on-dark);
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  transform: translateY(-200%);
+  transition: transform var(--dur-fast);
+}
+.skip:focus { transform: none; }
+
+/* --- Hero ---------------------------------------------------------------- */
+.hero { background: var(--bone); overflow: clip; }
+.hero::before {
+  content: "";
+  position: absolute; inset: 0;
+  background:
+    radial-gradient(60% 70% at 82% 28%, rgba(211, 157, 85, 0.14), transparent 62%),
+    radial-gradient(50% 60% at 8% 90%, rgba(4, 30, 65, 0.06), transparent 70%);
+  pointer-events: none;
+}
+/* Slow ambient drift on the warm glow */
+.hero::after {
+  content: "";
+  position: absolute;
+  top: -20%; right: -10%;
+  width: 60vw; height: 60vw;
+  background: radial-gradient(circle, rgba(211, 157, 85, 0.10), transparent 62%);
+  animation: drift 22s var(--ease-in-out) infinite alternate;
+  pointer-events: none;
+}
+@keyframes drift {
+  from { transform: translate3d(0, 0, 0) scale(1); }
+  to   { transform: translate3d(-6vw, 5vh, 0) scale(1.12); }
+}
+.hero__grid { position: relative; z-index: 1; }
+.hero .frame__media { aspect-ratio: 4 / 3.55; background: #e9e7e2; }
+.hero .frame__media img { object-position: 60% 50%; }
+.hero__title {
+  font-size: clamp(3.1rem, 1.1rem + 5.4vw, 6.2rem);
+  letter-spacing: -0.02em;
+}
+.hero__copy .lede { margin-top: 1.9rem !important; }
+
+/* Line-mask reveal (studio pattern: lines clipped, slide up staggered) */
+.line-mask { display: block; overflow: hidden; padding-bottom: 0.06em; margin-bottom: -0.06em; }
+.line-mask__inner {
+  display: block;
+  will-change: transform;
+  transition: transform 1.05s var(--ease-out);
+  transition-delay: var(--d, 0ms);
+}
+.js .line-mask__inner { transform: translateY(112%); }
+.js .hero.is-ready .line-mask__inner { transform: none; }
+
+/* --- Nav active state ---------------------------------------------------- */
+.nav__links a.is-active { opacity: 1; }
+.nav__links a.is-active::after { transform: scaleX(1); }
+
+/* --- Source --------------------------------------------------------------- */
+.source { background: var(--stone); }
+.strata {
+  position: relative;
+  border: 1px solid var(--line);
+  overflow: hidden;
+  aspect-ratio: 16 / 6;
+  background: #fff;
+}
+.strata img { width: 100%; height: 100%; object-fit: cover; object-position: center 40%; }
+.strata__label {
+  position: absolute; left: 1rem; bottom: 1rem;
+  padding: 0.45rem 0.7rem;
+  background: rgba(4, 30, 65, 0.9);
+  color: var(--on-dark);
+  font-size: 0.62rem; letter-spacing: 0.2em; text-transform: uppercase;
+}
+.source .chapter__index small { color: #4c5563; }
+
+/* --- Minerals ------------------------------------------------------------- */
+.minerals-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--s-6); align-items: end; }
+.non-detect {
+  display: inline-flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; align-items: center;
+  margin-top: 1.75rem; padding: 1rem 1.25rem;
+  border: 1px solid var(--line-dark);
+  font-size: 0.72rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--on-dark-muted);
+}
+.non-detect b { color: var(--gold); font-weight: 500; }
+.mineral-legend { display: flex; gap: 1.25rem; flex-wrap: wrap; font-size: 0.68rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--on-dark-muted); margin-bottom: 1rem; }
+.mineral-legend span { display: inline-flex; align-items: center; gap: 0.5rem; }
+.mineral-legend i { width: 18px; height: 4px; background: var(--gold); display: inline-block; }
+.mineral-legend i.tick { height: 10px; width: 2px; background: var(--on-dark); opacity: 0.6; }
+.mineral { transition: background var(--dur-med) var(--ease-out); }
+.mineral:hover { background: rgba(211, 157, 85, 0.05); }
+
+/* Three palate notes */
+.notes {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-top: clamp(3rem, 6vw, 5rem);
+  border-top: 1px solid var(--line-dark);
+  border-left: 1px solid var(--line-dark);
+}
+.note {
+  padding: clamp(1.5rem, 2.4vw, 2.25rem);
+  border-right: 1px solid var(--line-dark);
+  border-bottom: 1px solid var(--line-dark);
+}
+.note__k {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+.note h3 { font-family: var(--font-display); font-size: 1.8rem; font-weight: 400; margin-top: 1.1rem; }
+.note__val {
+  display: block;
+  margin-top: 0.5rem;
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  color: var(--gold);
+}
+.note__val small {
+  font-family: var(--font-body);
+  font-size: 0.64rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--on-dark-muted);
+  margin-left: 0.35rem;
+}
+.note p { font-size: 0.9rem; color: var(--on-dark-muted); margin-top: 0.7rem; line-height: 1.65; }
+
+/* --- Collection ----------------------------------------------------------- */
+.collection { background: var(--bone); }
+.section-head { display: flex; justify-content: space-between; align-items: end; gap: 2rem; flex-wrap: wrap; margin-bottom: clamp(2rem, 4vw, 3.25rem); }
+.section-head .lede { max-width: 40ch; }
+
+/* Pointer spotlight on product media */
+.product__media { position: relative; }
+.product__media::after {
+  content: "";
+  position: absolute; inset: 0;
+  background: radial-gradient(260px circle at var(--mx, 50%) var(--my, 50%), rgba(255, 255, 255, 0.5), transparent 65%);
+  mix-blend-mode: soft-light;
+  opacity: 0;
+  transition: opacity var(--dur-med);
+  pointer-events: none;
+}
+.product:hover .product__media::after { opacity: 1; }
+.product__cta:hover { color: var(--accent); }
+
+/* --- Statement ------------------------------------------------------------ */
+.statement__bg { background-image: url("img/bottle-rocks.jpg"); background-position: 62% 55%; }
+.statement { min-height: min(92vh, 860px); }
+
+/* --- FAQ ------------------------------------------------------------------ */
+.faq { background: var(--bone); }
+.faq__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: clamp(2rem, 6vw, 6rem);
+  align-items: start;
+}
+.faq__aside h2 { font-weight: 300; font-size: clamp(2.4rem, 4.6vw, 4rem); margin-top: 1rem; }
+.faq__aside .lede { margin-top: 1.25rem; }
+.faq__item { border-top: 1px solid var(--line); }
+.faq__item:last-child { border-bottom: 1px solid var(--line); }
+.faq__item summary {
+  list-style: none;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: 1.45rem 0;
+  cursor: pointer;
+  font-family: var(--font-display);
+  font-size: clamp(1.25rem, 1.6vw, 1.55rem);
+  line-height: 1.2;
+  transition: color var(--dur-fast);
+}
+.faq__item summary::-webkit-details-marker { display: none; }
+.faq__item summary:hover { color: var(--accent); }
+.faq__item summary::after {
+  content: "+";
+  flex: none;
+  font-family: var(--font-body);
+  font-size: 1.25rem;
+  font-weight: 300;
+  line-height: 1;
+  color: var(--accent);
+  transition: transform var(--dur-med) var(--ease-out);
+}
+.faq__item[open] summary::after { transform: rotate(45deg); }
+.faq__a { padding-bottom: 1.5rem; max-width: 62ch; }
+.faq__a p { color: var(--fg-muted); font-size: 0.95rem; }
+.faq__item[open] .faq__a { animation: faqIn 0.45s var(--ease-out); }
+@keyframes faqIn {
+  from { opacity: 0; transform: translateY(-6px); }
+  to   { opacity: 1; transform: none; }
+}
+
+/* --- Waitlist ------------------------------------------------------------- */
+.waitlist { background: var(--stone); }
+.waitlist__grid { display: grid; grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr); gap: clamp(2rem, 6vw, 6rem); align-items: start; }
+.waitlist__aside h2 { font-size: clamp(2.6rem, 5vw, 4.6rem); font-weight: 300; margin-top: 1rem; }
+.waitlist__aside .lede { margin-top: 1.25rem; }
+.waitlist__points { margin-top: 2rem; display: grid; gap: 0.75rem; font-size: 0.86rem; color: var(--fg-muted); }
+.waitlist__points li { display: flex; gap: 0.75rem; align-items: baseline; }
+.waitlist__points li::before { content: "◆"; color: var(--gold); font-size: 0.45rem; transform: translateY(-2px); }
+.waitlist .form {
+  background: rgba(255, 255, 255, 0.6);
+  border: 1px solid var(--line);
+  padding: clamp(1.25rem, 2.4vw, 2rem);
+}
+.field input:user-invalid { box-shadow: 0 1px 0 var(--gold-deep); }
+.waitlist .form .form__footer { padding-top: 1.75rem; padding-bottom: 0.25rem; }
+.waitlist .form .form__success { padding: 1.5rem 0.25rem; }
+.waitlist .form .field--full { padding-right: 0; }
+
+/* --- Small screens -------------------------------------------------------- */
+@media (max-width: 900px) {
+  .notes { grid-template-columns: 1fr; }
+  .faq__grid, .waitlist__grid, .minerals-head { grid-template-columns: 1fr; }
+  .hero__title .line-mask { white-space: normal; }
+}
+@media (max-width: 520px) {
+  .hero__title { font-size: clamp(2.9rem, 13vw, 4rem); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero::after { animation: none; }
+  .js .line-mask__inner { transform: none !important; }
+}
