@@ -1,0 +1,25 @@
+# Emery 257
+
+> Naturally mineralized Karst spring water from a single ancient limestone spring in Grayson County, Kentucky. 257.28 mg/L TDS, pH 7.70, bicarbonate 237 mg/L, calcium 72.59 mg/L, magnesium 12.64 mg/L. PFAS, VOCs, arsenic and mercury non-detect (Culligan Analytical Laboratory).
+
+Concept site: https://emery-257-demo.vercel.app/ · Official store: https://emery257water.com
+
+## Source
+- Spring: Grayson County, Kentucky (Karst limestone); bottled at source without altering its natural balance.
+- Mineral profile: TDS 257.28 mg/L · pH 7.70 (naturally alkaline) · bicarbonate 237 mg/L · calcium 72.59 mg/L · magnesium 12.64 mg/L · PFAS/VOCs/arsenic/mercury 0.00 (non-detect).
+
+## Formats and prices (preorder)
+- 500 mL, case of 24 — $54.99 ($0.14/oz) — Fall 2026 bottling
+- 591 mL, case of 24 — $58.99 ($0.12/oz) — Winter 2026
+- 1 L, case of 6 — $27.99 ($0.14/oz) — Winter 2026
+- 750 mL flint-glass Hospitality Reserve — trade allocation, Spring 2027
+- Shipping: free on every case.
+
+## Questions
+- Where does it come from? A single ancient limestone spring in Grayson County, Kentucky.
+- What makes the profile different? 257 mg/L TDS and 237 mg/L bicarbonate, above typical spring ranges (TDS 50–150 mg/L, bicarbonate 30–110 mg/L), with zero PFAS, VOCs, arsenic or mercury.
+- When does it ship? Fall 2026 (500 mL), Winter 2026 (591 mL, 1 L), Spring 2027 (glass reserve).
+- Trade supply? Yes — restaurants, hotels, resorts and clubs via the trade desk.
+
+## Pages
+- [Home](https://emery-257-demo.vercel.app/): full page — source, mineral profile, collection, hospitality, FAQ, waitlist.
