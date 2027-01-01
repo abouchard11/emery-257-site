@@ -2,11 +2,12 @@
 
 > Naturally mineralized Karst spring water from a single ancient limestone spring in Grayson County, Kentucky. 257.28 mg/L TDS, pH 7.70, bicarbonate 237 mg/L, calcium 72.59 mg/L, magnesium 12.64 mg/L. PFAS, VOCs, arsenic and mercury non-detect (Culligan Analytical Laboratory).
 
-Concept site: https://emery-257-demo.vercel.app/ · Official store: https://emery257water.com
+Concept site: https://emery-257-demo.vercel.app/ · Official store: https://emery257water.com · Published data sheet: https://emery257water.com/agents.md
 
 ## Source
-- Spring: Grayson County, Kentucky (Karst limestone); bottled at source without altering its natural balance.
+- Spring: Grayson County, Kentucky (Karst limestone); captured at the source and bottled without altering its natural balance.
 - Mineral profile: TDS 257.28 mg/L · pH 7.70 (naturally alkaline) · bicarbonate 237 mg/L · calcium 72.59 mg/L · magnesium 12.64 mg/L · PFAS/VOCs/arsenic/mercury 0.00 (non-detect).
+- Why "257": 257 mg/L is the naturally occurring TDS of the spring — the name is the measurement.
 
 ## Formats and prices (preorder)
 - 500 mL, case of 24 — $54.99 ($0.14/oz) — Fall 2026 bottling
@@ -15,11 +16,18 @@ Concept site: https://emery-257-demo.vercel.app/ · Official store: https://emer
 - 750 mL flint-glass Hospitality Reserve — trade allocation, Spring 2027
 - Shipping: free on every case.
 
+## Reading the numbers
+- TDS = total dissolved solids, the weight of naturally occurring minerals per litre. Purified water: <10 mg/L; common spring water: 50–150 mg/L; Emery 257: 257.28 mg/L.
+- Karst = limestone terrain shaped by dissolving rock, which filters and mineralizes groundwater.
+- "Naturally mineralized" = minerals present from the spring, not dosed back in after filtration.
+- Lab: Culligan Analytical Laboratory panel covering TDS, pH, bicarbonate, calcium, magnesium and a contaminant screen (PFAS, VOCs, arsenic, mercury — all non-detect).
+
 ## Questions
 - Where does it come from? A single ancient limestone spring in Grayson County, Kentucky.
 - What makes the profile different? 257 mg/L TDS and 237 mg/L bicarbonate, above typical spring ranges (TDS 50–150 mg/L, bicarbonate 30–110 mg/L), with zero PFAS, VOCs, arsenic or mercury.
 - When does it ship? Fall 2026 (500 mL), Winter 2026 (591 mL, 1 L), Spring 2027 (glass reserve).
 - Trade supply? Yes — restaurants, hotels, resorts and clubs via the trade desk.
+- Shipping? Free on every case; preorders confirmed in order.
 
 ## Pages
-- [Home](https://emery-257-demo.vercel.app/): full page — source, mineral profile, collection, hospitality, FAQ, waitlist.
+- [Home](https://emery-257-demo.vercel.app/): source, mineral profile, reading the water (TDS, karst, comparison table), collection, hospitality, FAQ, waitlist.
